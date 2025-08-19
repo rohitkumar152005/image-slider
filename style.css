@@ -1,0 +1,177 @@
+*{margin:0;
+    padding:0;
+    box-sizing:border-box}
+    body{
+        font-family:sans-serif;
+        background:#000;
+        color:#fff;
+        overflow:hidden;
+    }
+    header{
+        position:absolute;
+        top:0;
+        left:0;
+        width:100%;
+        padding:20px 40px;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        z-index:10;
+    }
+    header a{
+        color:#fff;
+        margin:0 15px;
+        text-decoration:none;
+        padding:8px 12px;
+        transition:0.3s;
+        position:relative;
+    }
+    header a:hover,
+    header a.active{
+        background-color:#0f0;
+        color:white;
+    }
+    /* header a.active::after{
+        content:'';
+        position:absolute;
+        left:0;bottom:0;
+        width:100%;
+        height:4px;
+        background:#0f0;
+        border-radius:2px;
+    } */
+
+    /* .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      background: #0f0;
+      width: 0%;
+      z-index: 1000;
+      animation: progress 10s linear infinite;
+    }
+    @keyframes progress {
+      from { width: 0%; }
+      to { width: 100%; }
+    } */
+
+    .container{
+      position: relative;
+      width: 100%;
+      height: 100vh;
+    }
+
+    
+    .overlay-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      padding-left: 60px;
+      animation: blurFade 1s ease forwards;
+    }
+
+    .overlay-content h2, .overlay-content h1, .overlay-content p , img {
+      animation: blurFade 1s ease forwards;
+    }
+
+    @keyframes blurFade {
+      from {
+        opacity: 0;
+        filter: blur(10px);
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        filter: blur(0);
+        transform: translateY(0);
+      }
+    }
+
+    .overlay-content h1{
+        font-size:4rem;
+        font-weight:700;
+        line-height:1;
+        mix-blend-mode:lighter;
+    }
+    
+    h2#headingText {
+    font-size: 45px;
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+    .overlay-content h1 .green{color:#0f0}
+
+    .overlay-content h2 {
+        font-size: 2rem; 
+        color: #ccc;
+         margin-bottom: 10px;
+        }
+
+    .overlay-content p{
+        margin:20px 0;
+        font-size:1rem;
+        color:#ccc;
+        max-width:500px;
+        mix-blend-mode:lighter;
+    }
+    .btn-group{display:flex;gap:20px}
+
+    .btn-group button{
+      padding:12px 24px;font-size:1rem;border:2px solid #fff;color:#fff;
+      background:transparent;cursor:pointer;transition:0.3s;font-weight:600;border-radius:4px;
+    }
+    .btn-group .subscribe{border-color:#0f0;color:#0f0}
+    .btn-group button:hover{
+      background:#0f0;color:#000;
+    }
+
+    .thumbs {
+      position:absolute;
+    bottom:80px;
+    left:60px;
+    display:flex;
+    gap:15px;
+    z-index:3;
+    }
+    .thumbs img{
+        width:120px;
+        height:80px;
+        object-fit:cover;
+        border-radius:12px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+    .thumbs img:hover{transform:scale(1.05)}
+
+    .nav-circle {
+      position:absolute;
+      bottom:40px;
+      left:50%;
+      transform:translateX(-50%);
+      display:flex;
+      gap:30px;
+      z-index:3;
+    }
+    .nav-circle button{
+      width:50px;
+      height:50px;
+      border:none;
+      border-radius:50%;
+      background:#0f0;
+      color:#000;
+      font-size:1.2rem;
+      cursor:pointer;
+      opacity:0.8;
+      transition:0.3s;
+    }
+    .nav-circle button:hover{
+        opacity:1;
+        transform:scale(1.1);
+    }
